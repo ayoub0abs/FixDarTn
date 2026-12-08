@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FixDarTn — trouvez un artisan et demandez un service à domicile en Tunisie.">
+  <title>FixDarTn — Services à domicile en Tunisie</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="FixDarTn accueil"><span class="brand-mark">F</span> FixDarTn</a>
+    <nav><a href="#services">Services</a><a href="#how">Comment ça marche</a><a href="#request" class="nav-cta">Demander un service</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">LES BONS PROFESSIONNELS, PRÈS DE CHEZ VOUS</p>
+        <h1>Un problème à la maison ?<br><span>On vous aide.</span></h1>
+        <p class="hero-text">Trouvez un artisan pour vos petits travaux, réparations et services à domicile partout en Tunisie.</p>
+        <a class="button primary" href="#request">Décrire mon besoin <span aria-hidden="true">→</span></a>
+        <p class="microcopy">Projet open source — version de démonstration</p>
+      </div>
+      <div class="hero-card">
+        <div class="hero-icon">⌂</div>
+        <p class="card-label">VOTRE MAISON, EN BONNES MAINS</p>
+        <div class="mini-row"><span class="mini-icon">🔧</span><div><b>Plomberie</b><small>Fuite, robinet, débouchage</small></div><span class="arrow">↗</span></div>
+        <div class="mini-row"><span class="mini-icon">⚡</span><div><b>Électricité</b><small>Installation, dépannage</small></div><span class="arrow">↗</span></div>
+        <div class="mini-row"><span class="mini-icon">🚚</span><div><b>Déménagement</b><small>Aide au transport et déplacement</small></div><span class="arrow">↗</span></div>
+        <p class="demo-note">Exemple d'interface — aucun prestataire n'est encore vérifié.</p>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-heading"><p class="eyebrow">NOS CATÉGORIES</p><h2>Quel service recherchez-vous ?</h2></div>
+      <div class="service-grid">
+        <button class="service" data-service="Plomberie"><span>🔧</span><b>Plomberie</b><small>Fuites, robinets, sanitaires</small></button>
+        <button class="service" data-service="Électricité"><span>⚡</span><b>Électricité</b><small>Pannes et installations</small></button>
+        <button class="service" data-service="Bâtiment"><span>🧱</span><b>Bâtiment</b><small>Peinture et petits travaux</small></button>
+        <button class="service" data-service="Déménagement"><span>🚚</span><b>Déménagement</b><small>Transport et manutention</small></button>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <p class="eyebrow">SIMPLE ET RAPIDE</p><h2>Comment ça marche ?</h2>
+      <div class="steps">
+        <div><span>01</span><h3>Décrivez le besoin</h3><p>Choisissez une catégorie et expliquez le problème.</p></div>
+        <div><span>02</span><h3>Un professionnel vous contacte</h3><p>Dans la future plateforme, les demandes seront transmises aux prestataires.</p></div>
+        <div><span>03</span><h3>Convenez de l'intervention</h3><p>Confirmez directement les détails avec le professionnel.</p></div>
+      </div>
+    </section>
+
+    <section class="request-section" id="request">
+      <div><p class="eyebrow">VOTRE DEMANDE</p><h2>De quoi avez-vous besoin ?</h2><p>Remplissez ce formulaire de démonstration. Votre demande sera enregistrée uniquement dans cette page, sur votre appareil.</p></div>
+      <form id="request-form">
+        <label>Nom<input name="name" required placeholder="Votre nom"></label>
+        <label>Téléphone<input name="phone" required inputmode="tel" placeholder="+216 XX XXX XXX"></label>
+        <label>Gouvernorat
+          <select name="region" required><option value="">Choisir une région</option><option>Tunis</option><option>Ariana</option><option>Ben Arous</option><option>Manouba</option><option>Nabeul</option><option>Sousse</option><option>Monastir</option><option>Sfax</option><option>Bizerte</option><option>Autre</option></select>
+        </label>
+        <label>Service souhaité<select name="service" id="service-select" required><option value="">Choisir un service</option><option>Plomberie</option><option>Électricité</option><option>Bâtiment</option><option>Déménagement</option><option>Autre</option></select></label>
+        <label class="full">Décrivez votre besoin<textarea name="details" rows="4" required placeholder="Expliquez brièvement le problème..."></textarea></label>
+        <button class="button primary full" type="submit">Enregistrer la demande <span>→</span></button>
+        <p class="form-message full" id="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">F</span> FixDarTn</a><p>Un projet open source pour faciliter l'accès aux services à domicile en Tunisie.</p><small>Démo indépendante — pas encore un service commercial.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
